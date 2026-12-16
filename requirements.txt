@@ -1,0 +1,6 @@
+
+requirements
+streamlit
+pandas
+python-dotenv
+groq
